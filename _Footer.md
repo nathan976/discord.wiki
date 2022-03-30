@@ -1,0 +1,1 @@
+my server is a server where you can meet people and make friends and just goof around this server is for everyone and anyone it is for people that have trouble making friends or want friends because it should be easy to make friends on this server.
